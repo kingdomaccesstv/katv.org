@@ -1,5 +1,73 @@
 [
   {
+    "title": "Lyndon Inst.: 2026 Winter Arts Showcase",
+    "path": "/vod/concerts/2026/li20261203",
+    "cablecastShowId": 15732,
+    "date": "2026-12-03",
+    "location": "Lyndon Institute",
+    "categories": [
+      "concerts",
+      "li"
+    ],
+    "teaserImage": "/assets/images/vod/2026/li20261203.jpg",
+    "videoSource": "vimeo",
+    "videoId": "1252853349"
+  },
+  {
+    "title": "Northeast CESA Meeting, 12/2/26",
+    "path": "/vod/pubmtgs/2026/necesa20261202",
+    "cablecastShowId": 15747,
+    "date": "2026-12-02",
+    "location": "Virtual",
+    "categories": [
+      "public-meetings"
+    ],
+    "teaserImage": "/assets/images/vod/2026/necesa20261202.jpg",
+    "videoSource": "archive.org",
+    "videoId": "katv-northeastcesa-mtg-120226-15747"
+  },
+  {
+    "title": "Concord Select Board, 12/1/26",
+    "path": "/vod/concordselect/2026/20261201",
+    "cablecastShowId": 15730,
+    "date": "2026-12-01",
+    "location": "Concord",
+    "categories": [
+      "concordselect",
+      "public-meetings"
+    ],
+    "teaserImage": "/assets/images/vod/2026/concordselect20261201.jpg",
+    "videoSource": "archive.org",
+    "videoId": "katv-concordselect-mtg-120126-15730"
+  },
+  {
+    "title": "St. J. Athenaeum: Music in the Gallery - Linda Warnaar",
+    "path": "/vod/stjath/2026/20261125",
+    "cablecastShowId": 15688,
+    "date": "2026-11-25",
+    "location": "St. Johnsbury Athenaeum",
+    "categories": [
+      "lectures-forums",
+      "stjath"
+    ],
+    "teaserImage": "/assets/images/vod/2026/stjath20261125.jpg",
+    "videoSource": "vimeo",
+    "videoId": "1251511205"
+  },
+  {
+    "title": "NEK Chamber: Legi. Road Show, 12/1/26",
+    "path": "/vod/other/2026/nekc20261201",
+    "cablecastShowId": 15740,
+    "date": "2026-12-01",
+    "location": "St. Johnsbury Athenaeum",
+    "categories": [
+      "nekchamber"
+    ],
+    "teaserImage": "/assets/images/vod/2026/nekc20261201.jpg",
+    "videoSource": "vimeo",
+    "videoId": "1253453421"
+  },
+  {
     "title": "St. Johnsbury Select Board, 11/23/26 Special Meeting",
     "path": "/vod/stjselect/2026/20261123sm",
     "cablecastShowId": 15737,
