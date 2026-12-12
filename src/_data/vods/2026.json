@@ -1,5 +1,60 @@
 [
   {
+    "title": "Groton Select Board, 12/8/26",
+    "path": "/vod/grotonselect/2026/20261208",
+    "cablecastShowId": 15767,
+    "date": "2026-12-08",
+    "location": "Groton",
+    "categories": [
+      "public-meetings",
+      "grotonselect"
+    ],
+    "teaserImage": "/assets/images/vod/2026/grotonselect20261208.jpg",
+    "videoSource": "archive.org",
+    "videoId": "katv-grotonselect-mtg-120826-15767"
+  },
+  {
+    "title": "St. J. Athenaeum: Thaddeus Robinson",
+    "path": "/vod/stjath/2026/20261208",
+    "cablecastShowId": 15743,
+    "date": "2026-12-08",
+    "location": "St. Johnsbury Athenaeum",
+    "categories": [
+      "lectures-forums",
+      "stjath"
+    ],
+    "teaserImage": "/assets/images/vod/2026/stjath20261208.jpg",
+    "videoSource": "vimeo",
+    "videoId": "1254403360"
+  },
+  {
+    "title": "Lyndon Select Board, 12/7/26",
+    "path": "/vod/lyndonselect/2026/20261207",
+    "cablecastShowId": 15742,
+    "date": "2026-12-07",
+    "location": "Lyndonville Municipal Offices",
+    "categories": [
+      "public-meetings",
+      "lyndonselect"
+    ],
+    "teaserImage": "/assets/images/vod/2026/lyndonselect20261207.jpg",
+    "videoSource": "archive.org",
+    "videoId": "katv-lyndonselect-mtg-120726-15742"
+  },
+  {
+    "title": "North Country Chorus: 2026 Holiday Concert",
+    "path": "/vod/concerts/2026/ncc20261206",
+    "cablecastShowId": 15741,
+    "date": "2026-12-06",
+    "location": "United Community Church, St. Johnsbury",
+    "categories": [
+      "concerts"
+    ],
+    "teaserImage": "/assets/images/vod/2026/ncc20261206.jpg",
+    "videoSource": "vimeo",
+    "videoId": "1254826033"
+  },
+  {
     "title": "Lyndon Inst.: 2026 Winter Arts Showcase",
     "path": "/vod/concerts/2026/li20261203",
     "cablecastShowId": 15732,
