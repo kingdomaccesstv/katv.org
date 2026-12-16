@@ -1,5 +1,46 @@
 [
   {
+    "title": "St. J. Sparkles: 2026, Highlands View Chamber Ensemble",
+    "path": "/vod/concerts/2026/hvce20261212",
+    "cablecastShowId": 15744,
+    "date": "2026-12-12",
+    "location": "South Church Hall",
+    "categories": [
+      "concerts"
+    ],
+    "teaserImage": "/assets/images/vod/2026/hvce20261212.jpg",
+    "videoSource": "vimeo",
+    "videoId": "1254826033"
+  },
+  {
+    "title": "St. Johnsbury Select Board, 12/14/26",
+    "path": "/vod/stjselect/2026/20261214",
+    "cablecastShowId": 15756,
+    "date": "2026-12-14",
+    "location": "St. Johnsbury",
+    "categories": [
+      "public-meetings",
+      "stjselect"
+    ],
+    "teaserImage": "/assets/images/vod/2026/stjselect20261214.jpg",
+    "videoSource": "archive.org",
+    "videoId": "katv-stjselect-mtg-121426-15756"
+  },
+  {
+    "title": "St. Johnsbury School Board, 12/14/26",
+    "path": "/vod/stjschool/2026/20261214",
+    "cablecastShowId": 15757,
+    "date": "2026-12-14",
+    "location": "Welcome Center, St. Johnsbury",
+    "categories": [
+      "stjschool",
+      "public-meetings"
+    ],
+    "teaserImage": "/assets/images/vod/2026/stjschool20261214.jpg",
+    "videoSource": "archive.org",
+    "videoId": "katv-stjschool-mtg-121426-15757"
+  },
+  {
     "title": "Groton Select Board, 12/8/26",
     "path": "/vod/grotonselect/2026/20261208",
     "cablecastShowId": 15767,
