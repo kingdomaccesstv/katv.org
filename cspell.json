@@ -1,0 +1,24 @@
+{
+  "version": "0.2",
+  "ignorePaths": ["cspell.json", ".cspell/**"],
+  "dictionaryDefinitions": [
+    {
+      "name": "project-words",
+      "path": "./.cspell/dict.txt",
+      "addWords": true
+    }
+  ],
+  "dictionaries": ["project-words"],
+  "patterns": [
+    {
+      "name": "json-title-location",
+      "pattern": "/\"(?:title|location)\"\\s*:\\s*\"(?:[^\"\\\\]|\\\\.)*\"/g"
+    }
+  ],
+  "overrides": [
+    {
+      "filename": "/src/_data/vods/*.json",
+      "includeRegExpList": ["json-title-location"]
+    }
+  ]
+}
