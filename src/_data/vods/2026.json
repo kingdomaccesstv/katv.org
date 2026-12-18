@@ -1,5 +1,44 @@
 [
   {
+    "title": "KATV Studio: Swing North, Phil Brown",
+    "path": "/vod/studio/2026/sn20261215",
+    "cablecastShowId": 15789,
+    "date": "2026-12-15",
+    "location": "KATV Studio",
+    "categories": [
+      "other"
+    ],
+    "teaserImage": "/assets/images/vod/2026/sn20261215.jpg",
+    "videoSource": "vimeo",
+    "videoId": "1256372898"
+  },
+  {
+    "title": "STJ History & Heritage Center: STJ Sparkles Music",
+    "path": "/vod/other/2026/stjhhc20261212",
+    "cablecastShowId": 15781,
+    "date": "2026-12-12",
+    "location": "St. Johnsbury History & Heritage Center",
+    "categories": [
+      "other"
+    ],
+    "teaserImage": "/assets/images/vod/2026/stjhhc20261212.jpg",
+    "videoSource": "vimeo",
+    "videoId": "1256468357"
+  },
+  {
+    "title": "St. J. Athenaeum: 2026 St. J Sparkles Holiday Celebration",
+    "path": "/vod/stjath/2026/sparkles20261212",
+    "cablecastShowId": 15761,
+    "date": "2026-12-12",
+    "location": "St. Johnsbury Athenaeum",
+    "categories": [
+      "stjath"
+    ],
+    "teaserImage": "/assets/images/vod/2026/sparkles20261212.jpg",
+    "videoSource": "vimeo",
+    "videoId": "1256372897"
+  },
+  {
     "title": "St. J. Sparkles: 2026, Highlands View Chamber Ensemble",
     "path": "/vod/concerts/2026/hvce20261212",
     "cablecastShowId": 15744,
@@ -982,7 +1021,7 @@
     ],
     "teaserImage": "/assets/images/vod/2026/stjselect20260914.jpg",
     "videoSource": "archive.org",
-    "videoId": "katv-stjselect-mtg-091426-15548"
+    "videoId": "katv-stjselect-mtg-091426-15522"
   },
   {
     "title": "St. Johnsbury Select Board, 9/14/26 Special Meeting",
