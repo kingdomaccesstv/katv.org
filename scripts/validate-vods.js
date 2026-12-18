@@ -101,7 +101,7 @@ function getFilesToValidate() {
 }
 
 // Validate a single VOD entry
-function validateEntry(entry, index, filename, showIdMap, pathMap) {
+function validateEntry(entry, index, filename, showIdMap, pathMap, videoIdMap) {
   const errors = [];
   const requiredKeys = new Set([
     'title', 'path', 'cablecastShowId', 'date', 'location', 
@@ -204,6 +204,15 @@ function validateEntry(entry, index, filename, showIdMap, pathMap) {
   // 9. Video ID validation
   if (typeof entry.videoId !== 'string' || entry.videoId.trim() === '') {
     errors.push(`"videoId" must be a non-empty string (got: ${JSON.stringify(entry.videoId)})`);
+  } else if (videoIdMap) {
+    const occurrences = videoIdMap.get(entry.videoId.trim());
+    if (occurrences && occurrences.length > 1) {
+      const others = occurrences
+        .filter(occ => !(occ.relativePath === filename && occ.index === index))
+        .map(occ => `${occ.relativePath} at index ${occ.index}`)
+        .join(', ');
+      errors.push(`Duplicate "videoId" ${JSON.stringify(entry.videoId)} (also found in ${others})`);
+    }
   }
 
   return errors;
@@ -222,6 +231,7 @@ function main() {
 
   const fileData = [];
   const showIdMap = new Map();
+  const videoIdMap = new Map();
   const pathMap = buildPathMap();
 
   files.forEach(filePath => {
@@ -255,6 +265,13 @@ function main() {
             showIdMap.get(id).push({ relativePath, index, title: entry.title });
           }
         }
+        if (entry && typeof entry === 'object' && typeof entry.videoId === 'string' && entry.videoId.trim() !== '') {
+          const vid = entry.videoId.trim();
+          if (!videoIdMap.has(vid)) {
+            videoIdMap.set(vid, []);
+          }
+          videoIdMap.get(vid).push({ relativePath, index, title: entry.title });
+        }
       });
     } catch (err) {
       console.error(`\x1b[31m[ERROR]\x1b[0m ${relativePath}: Failed to read file - ${err.message}`);
@@ -265,7 +282,7 @@ function main() {
   fileData.forEach(({ relativePath, vods }) => {
     let fileHasErrors = false;
     vods.forEach((entry, index) => {
-      const errors = validateEntry(entry, index, relativePath, showIdMap, pathMap);
+      const errors = validateEntry(entry, index, relativePath, showIdMap, pathMap, videoIdMap);
       if (errors.length > 0) {
         fileHasErrors = true;
         totalErrors += errors.length;
